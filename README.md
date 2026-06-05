@@ -73,7 +73,7 @@
   A client-side mod that reassigns the IDs of items and blocks if those IDs are already in use. (Requires GuiAPI!) (Only works with CustomTerrainItemsV2!)
 
 ## mod_IndustrialCraft_CustomV2
-  A client-side mod that adds industrial revolution to the game. (Requires ScotsToolsAPI, MoreBlockIDs, CustomTerrainItemsV2!)
+  A client-side mod (port of IndustrialCraft for beta 1.3_01) that adds industrial revolution to the game. (Requires ScotsToolsAPI, MoreBlockIDs, CustomTerrainItemsV2!)
 
 ## mod_PlasticCraftV2
   A client-side mod that adds plastic to the game. (Requires MoreBlockIDs, CustomTerrainItemsV2!)
@@ -107,3 +107,6 @@
 
 ## CypressServerRemake
    A remake of a server for Cypress based on Alpha 1.2.6 server. Fixes damage, doors, signs, furnaces, chests, freezers, boats, minecarts, arrows, essence projectiles, spears, levers, buttons, greenstone, and many more.
+
+## mod_IndustrialCraft2
+   A client-side mod (port of IndustrialCraft2 for beta 1.8.1) that adds industrial revolution to the game. (Requires ScotsToolsAPI, MoreBlockIDs, CustomTerrainItemsV2!)
